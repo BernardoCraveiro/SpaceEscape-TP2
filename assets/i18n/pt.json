@@ -1,0 +1,15 @@
+{
+  "game_title": "Space Escape",
+  "subtitle": "Foge aos asteroides. Abate os inimigos.",
+  "start_prompt": "Prime ESPAÇO ou clica para começar",
+  "language_label": "Idioma",
+  "language_switch_hint": "Prime 1 para Português, 2 para English",
+  "score_label": "Pontos",
+  "lives_label": "Vidas",
+  "instructions": "Setas / WASD para mover, ESPAÇO para disparar",
+  "game_over_title": "FIM DE JOGO",
+  "final_score_label": "Pontuação final",
+  "restart_prompt": "Prime R ou clica para reiniciar",
+  "menu_prompt": "Prime M para voltar ao menu",
+  "level_label": "Nível"
+}

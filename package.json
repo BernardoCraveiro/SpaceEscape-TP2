@@ -1,0 +1,9 @@
+{
+  "name": "space-escape-tp2",
+  "version": "1.0.0",
+  "description": "TP2 Phaser 3 (Época de Recurso) - Space Escape, um shooter/avoidance 2D top-down.",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve . -l 8080"
+  }
+}

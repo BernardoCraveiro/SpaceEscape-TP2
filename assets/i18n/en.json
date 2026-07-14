@@ -1,0 +1,15 @@
+{
+  "game_title": "Space Escape",
+  "subtitle": "Dodge the asteroids. Take down the enemies.",
+  "start_prompt": "Press SPACE or click to start",
+  "language_label": "Language",
+  "language_switch_hint": "Press 1 for Português, 2 for English",
+  "score_label": "Score",
+  "lives_label": "Lives",
+  "instructions": "Arrows / WASD to move, SPACE to shoot",
+  "game_over_title": "GAME OVER",
+  "final_score_label": "Final score",
+  "restart_prompt": "Press R or click to restart",
+  "menu_prompt": "Press M for the menu",
+  "level_label": "Level"
+}
